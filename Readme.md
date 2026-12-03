@@ -1,13 +1,8 @@
 # 🍦 Niritalia
 
-```text
-███    ██ ██ ██████  ██ ████████  █████  ██      ██  █████  
-████   ██ ██ ██   ██ ██    ██    ██   ██ ██      ██ ██   ██ 
-██ ██  ██ ██ ██████  ██    ██    ███████ ██      ██ ███████ 
-██  ██ ██ ██ ██   ██ ██    ██    ██   ██ ██      ██ ██   ██ 
-██   ████ ██ ██   ██ ██    ██    ██   ██ ███████ ██ ██   ██      
-                                   
-```
+<p align="center">
+  <img src="assets/niritalia-banner.svg" alt="Niritalia" width="100%">
+</p>
 
 > A clean, minimalist cream-colored rice pairing the **Niri** scrollable-tiling window manager with the **Noctalia** shell environment on **CachyOS**. 
 > 
