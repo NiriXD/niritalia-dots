@@ -1,5 +1,3 @@
-# 🍦 Niritalia
-
 <p align="center">
   <img src="assets/niritalia-banner2.svg" alt="Niritalia" width="100%">
 </p>
